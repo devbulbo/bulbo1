@@ -17,7 +17,7 @@ const Formulaire = () => {
                 <fieldset>
                     <legend>NewsLetter</legend>
                     <label>email:</label>
-                    <input type="text" name="email" value={email} onChange={handleEmailChange} placeholder="Entrez votre email" autocomplete="on" required
+                    <input type="text" name="email" value={email} onChange={handleEmailChange} placeholder="Entrez votre email" autoComplete="on" required
                         autofocus
                         
                     /><br/>
